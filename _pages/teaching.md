@@ -18,13 +18,13 @@ calendar: false
 - Introduction to Programming with R `CMB, BIP` -- 25/26, 26/27
 
 #### Abbreviations of study programs that I teach in
-**MSc: Applied Mathematics and Statistics** `(MAS)` with tracks
-- `Computational & Mathematical Biology (CMB)`
-- `Data Sciences (DS)`
-- `Ingénierie Mathématiques et Sciences Actuarielles (IMSA)`
-- `MASS : analyse des Populations (MASSPop)`
+**MSc: Applied Mathematics and Statistics** `MAS` with tracks
+- Computational & Mathematical Biology `CMB`
+- Data Sciences `DS`
+- Ingénierie Mathématiques et Sciences Actuarielles `IMSA`
+- MASS : analyse des Populations `MASSPop`
 
-**MSc: Integrative Biology and Physiology** `(BIP)`
+**MSc: Integrative Biology and Physiology** `BIP`
 
 
 ---
