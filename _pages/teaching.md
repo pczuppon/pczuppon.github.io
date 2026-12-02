@@ -34,6 +34,6 @@ calendar: false
 
 I was involved in many different courses in the Biology department, from Bachelor to PhD level. Here, I am only highlighting two **Master courses (4 week blocks)** that I developed and taught.
 
-- Modeling of biological systems
+- Modeling of Biological Systems
 - Advanced Statistics
 
